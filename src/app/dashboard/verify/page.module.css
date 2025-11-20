@@ -1,0 +1,232 @@
+.container {
+    height: calc(100vh - 120px);
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    margin-bottom: 32px;
+}
+
+.title {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 32px;
+    flex: 1;
+    min-height: 0;
+    /* Important for nested scrolling */
+}
+
+.ledgerSection {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.sectionTitle {
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+    color: var(--primary);
+}
+
+.chainContainer {
+    overflow-y: auto;
+    padding-right: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-bottom: 20px;
+}
+
+/* Scrollbar styling */
+.chainContainer::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chainContainer::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.chainContainer::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+}
+
+.block {
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-left: 4px solid transparent;
+}
+
+.block:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.activeBlock {
+    background: rgba(0, 229, 153, 0.05);
+    border-left-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.blockHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.blockIndex {
+    font-weight: 700;
+    color: var(--foreground);
+}
+
+.timestamp {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.hashRow {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 8px;
+}
+
+.label {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.4);
+    text-transform: uppercase;
+}
+
+.hash {
+    font-family: monospace;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.statusBadge {
+    display: inline-block;
+    padding: 4px 8px;
+    background: rgba(0, 229, 153, 0.1);
+    color: var(--primary);
+    font-size: 0.75rem;
+    border-radius: 4px;
+    margin-top: 8px;
+}
+
+.analysisSection {
+    min-height: 0;
+}
+
+.reportCard {
+    padding: 40px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.reportTitle {
+    font-size: 1.8rem;
+    margin-bottom: 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 16px;
+}
+
+.evidenceInfo {
+    margin-bottom: 32px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.loadingState {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: var(--primary);
+}
+
+.loadingState div {
+    font-size: 4rem;
+    margin-bottom: 16px;
+}
+
+.scoreContainer {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin-bottom: 40px;
+}
+
+.scoreCircle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 8px solid;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.scoreValue {
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.scoreLabel {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.verdict h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.verdict p {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.detailsList h4 {
+    margin-bottom: 16px;
+    color: var(--primary);
+}
+
+.detailsList ul {
+    list-style: none;
+}
+
+.detailsList li {
+    margin-bottom: 12px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.detailsList li::before {
+    content: "•";
+    color: var(--primary);
+    position: absolute;
+    left: 0;
+}
+
+.emptyState {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 1.1rem;
+    border: 2px dashed rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-md);
+}

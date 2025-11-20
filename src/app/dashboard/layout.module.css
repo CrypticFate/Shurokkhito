@@ -1,0 +1,18 @@
+.layout {
+    display: flex;
+    min-height: 100vh;
+    background: var(--background);
+}
+
+.mainContent {
+    flex: 1;
+    margin-left: 280px;
+    /* Sidebar width */
+    padding: 40px;
+    min-height: 100vh;
+}
+
+.contentWrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
